@@ -278,4 +278,21 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.key === 'Escape') closeVideoModal();
     });
 
+
+    // ================================================================
+    // 8. ANALYTICS — Tracking de clics hacia la App Web
+    // ================================================================
+    document.querySelectorAll('[data-app-source]').forEach((link) => {
+        link.addEventListener('click', () => {
+            const source = link.getAttribute('data-app-source') || 'unknown';
+            if (typeof window.gtag === 'function') {
+                window.gtag('event', 'click_web_app', {
+                    event_category: 'engagement',
+                    event_label: source,
+                    link_url: link.href
+                });
+            }
+        });
+    });
+
 });
