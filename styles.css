@@ -727,9 +727,9 @@ img { max-width: 100%; display: block; }
 }
 
 .solution-card:hover {
-    transform: translateY(-8px);
-    border-color: rgba(212,175,55,0.4);
-    box-shadow: 0 24px 60px rgba(0,0,0,0.4), 0 0 30px var(--gold-glow);
+    transform: translateY(-8px) scale(1.03);
+    border-color: rgba(212,175,55,0.5);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.45), 0 0 32px var(--gold-glow);
 }
 
 .solution-card--featured {
