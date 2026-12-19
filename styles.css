@@ -2685,42 +2685,53 @@ footer {
 .app-showcase__features {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 18px;
     margin-bottom: 34px;
 }
 
 .app-showcase__features li {
     display: flex;
-    align-items: flex-start;
-    gap: 14px;
+    align-items: center;
+    gap: 16px;
 }
 
 .app-feature__icon {
-    width: 40px;
-    height: 40px;
-    border-radius: 12px;
-    background: rgba(212,175,55,0.12);
-    border: 1px solid rgba(212,175,55,0.32);
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(212,175,55,0.22) 0%, rgba(212,175,55,0.08) 100%);
+    border: 1px solid rgba(212,175,55,0.45);
+    box-shadow: 0 4px 16px rgba(212,175,55,0.14), inset 0 1px 0 rgba(255,255,255,0.12);
     color: var(--accent);
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    font-size: 0.95rem;
+    font-size: 1.12rem;
+    line-height: 1;
+    transition: var(--transition);
+}
+
+.app-showcase__features li:hover .app-feature__icon {
+    background: linear-gradient(135deg, rgba(212,175,55,0.34) 0%, rgba(212,175,55,0.14) 100%);
+    border-color: var(--accent);
+    color: var(--accent-light);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(212,175,55,0.28);
 }
 
 .app-showcase__features strong {
     display: block;
-    font-size: 0.96rem;
+    font-size: 0.98rem;
     font-weight: 700;
     color: var(--white);
-    margin-bottom: 2px;
+    margin-bottom: 3px;
 }
 
-.app-showcase__features span {
+.app-showcase__features div span {
     display: block;
-    font-size: 0.86rem;
-    color: rgba(255,255,255,0.65);
+    font-size: 0.87rem;
+    color: rgba(255,255,255,0.68);
     line-height: 1.5;
 }
 
