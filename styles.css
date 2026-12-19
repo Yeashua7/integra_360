@@ -2556,13 +2556,9 @@ footer {
     }
     .work-card__image-wrapper--reviews { height: 460px !important; }
 
-    /* Testimonios: 2 columnas */
+    /* Testimonios: 2 columnas (6 reseñas = 3 filas exactas) */
     .testimonials-grid {
         grid-template-columns: repeat(2, 1fr);
-    }
-
-    .testimonial-card--featured {
-        grid-column: 1 / -1;
     }
 }
 
@@ -2769,35 +2765,51 @@ footer {
 }
 
 .app-phone-mockup {
+    display: block;
     width: 100%;
     max-width: 280px;
-    background: #030a18;
-    border-radius: 34px;
-    padding: 12px;
-    border: 2px solid rgba(212,175,55,0.45);
-    box-shadow: 0 24px 60px rgba(0,0,0,0.55), 0 0 36px rgba(212,175,55,0.16);
+    background: linear-gradient(160deg, #0b1830 0%, #030a18 100%);
+    border-radius: 36px;
+    padding: 12px 11px 10px;
+    border: 2px solid rgba(212,175,55,0.5);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.55), 0 0 36px rgba(212,175,55,0.18);
     position: relative;
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
-.app-phone-mockup__notch {
-    width: 96px;
-    height: 16px;
-    background: #030a18;
-    border-radius: 0 0 12px 12px;
-    margin: 0 auto -8px;
-    position: relative;
-    z-index: 2;
+.app-phone-mockup:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+    box-shadow: 0 30px 70px rgba(0,0,0,0.6), 0 0 44px rgba(212,175,55,0.3);
 }
 
-.app-phone-mockup__screen {
-    background: linear-gradient(180deg, #071630 0%, #051024 100%);
-    border-radius: 24px;
-    padding: 22px 18px 18px;
-    border: 1px solid rgba(255,255,255,0.06);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
+.app-phone-mockup__speaker {
+    width: 58px;
+    height: 5px;
+    border-radius: 50px;
+    background: rgba(255,255,255,0.18);
+    margin: 2px auto 10px;
+}
+
+.app-phone-mockup__screen--image {
+    border-radius: 22px;
+    overflow: hidden;
+    background: #051024;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.app-phone-mockup__screenshot {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.app-phone-mockup__home-bar {
+    width: 88px;
+    height: 4px;
+    border-radius: 50px;
+    background: rgba(255,255,255,0.22);
+    margin: 9px auto 2px;
 }
 
 .app-phone-mockup__status {

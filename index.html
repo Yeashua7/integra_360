@@ -149,7 +149,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="styles.css?v=5.2" />
+    <link rel="stylesheet" href="styles.css?v=5.3" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
 
 </head>
@@ -650,56 +650,27 @@
                     </div>
                 </div>
 
-                <div class="app-showcase__visual" aria-hidden="true">
-                    <div class="app-phone-mockup">
-                        <div class="app-phone-mockup__notch"></div>
-                        <div class="app-phone-mockup__screen">
-                            <div class="app-phone-mockup__status">
-                                <span class="app-status-dot"></span>
-                                <span>Plataforma activa</span>
-                            </div>
-                            <div class="app-phone-mockup__brand">
-                                <img
-                                    src="img/app-icon.jpg"
-                                    alt=""
-                                    class="app-phone-mockup__logo"
-                                    width="88"
-                                    height="88"
-                                    loading="lazy"
-                                    decoding="async"
-                                />
-                                <strong class="gold-metallic-text">INTEGRA 360°</strong>
-                                <span>App Web Oficial</span>
-                            </div>
-                            <div class="app-phone-mockup__cards">
-                                <div class="app-mini-card">
-                                    <i class="fas fa-home"></i>
-                                    <span>Hogares</span>
-                                    <i class="fas fa-chevron-right app-mini-card__arrow"></i>
-                                </div>
-                                <div class="app-mini-card">
-                                    <i class="fas fa-building"></i>
-                                    <span>Empresas</span>
-                                    <i class="fas fa-chevron-right app-mini-card__arrow"></i>
-                                </div>
-                                <div class="app-mini-card">
-                                    <i class="fas fa-city"></i>
-                                    <span>Administraciones</span>
-                                    <i class="fas fa-chevron-right app-mini-card__arrow"></i>
-                                </div>
-                            </div>
-                            <a
-                                href="https://app.integra360corp.com/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="app-phone-mockup__cta"
-                                data-app-source="showcase_mockup"
-                                tabindex="-1"
-                            >
-                                Ingresar ahora <i class="fas fa-arrow-right"></i>
-                            </a>
+                <div class="app-showcase__visual">
+                    <a
+                        href="https://app.integra360corp.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="app-phone-mockup"
+                        data-app-source="showcase_mockup"
+                        aria-label="Vista previa de la App Web INTEGRA 360° — clic para ingresar"
+                    >
+                        <div class="app-phone-mockup__speaker" aria-hidden="true"></div>
+                        <div class="app-phone-mockup__screen app-phone-mockup__screen--image">
+                            <img
+                                src="img/app-preview.jpg"
+                                alt="Pantalla de acceso cliente de la App Web oficial de INTEGRA 360°"
+                                class="app-phone-mockup__screenshot"
+                                loading="lazy"
+                                decoding="async"
+                            />
                         </div>
-                    </div>
+                        <div class="app-phone-mockup__home-bar" aria-hidden="true"></div>
+                    </a>
                 </div>
             </div>
         </div>
@@ -722,7 +693,7 @@
                 <!-- Rating global -->
                 <div class="accion-rating-badge" aria-label="Calificación global de INTEGRA 360°">
                     <span class="accion-stars" aria-hidden="true">★★★★★</span>
-                    <span class="accion-rating-text">5.0 · 3 opiniones verificadas</span>
+                    <span class="accion-rating-text">5.0 · 6 opiniones verificadas</span>
                 </div>
             </div>
 
@@ -733,7 +704,7 @@
                 <article class="work-card work-card--main reveal-on-scroll" id="work-card-reviews"
                     data-lightbox="gallery"
                     data-src="img/trabajos/verificado-screenshot.jpg"
-                    data-alt="Perfil verificado de INTEGRA 360° con calificación 5.0 y 3 opiniones"
+                    data-alt="Perfil verificado de INTEGRA 360° con calificación 5.0 y 6 opiniones"
                     role="button"
                     tabindex="0"
                     aria-label="Ver perfil verificado de INTEGRA 360°"
@@ -741,7 +712,7 @@
                     <div class="work-card__image-wrapper">
                         <img
                             src="img/trabajos/verificado-screenshot.jpg"
-                            alt="Perfil verificado de INTEGRA 360° con calificación 5.0 estrellas y 3 opiniones reales de clientes"
+                            alt="Perfil verificado de INTEGRA 360° con calificación 5.0 estrellas y 6 opiniones reales de clientes"
                             class="work-card__image"
                             loading="lazy"
                             decoding="async"
@@ -760,7 +731,7 @@
                     </div>
                     <div class="work-card__footer work-card__footer--reviews">
                         <h3 class="work-card__title">Perfil verificado</h3>
-                        <span class="work-card__type">5.0 ★★★★★ · 3 opiniones reales</span>
+                        <span class="work-card__type">5.0 ★★★★★ · 6 opiniones reales</span>
                     </div>
                 </article>
 
@@ -892,22 +863,22 @@
 
                 <div class="testimonials-grid" role="list" aria-label="Testimonios de clientes de INTEGRA 360°">
 
-                    <!-- Testimonio 1: Marcela M. -->
+                    <!-- Testimonio 1: Oscar Z. -->
                     <article class="testimonial-card reveal-on-scroll" id="testimonial-1" role="listitem">
                         <div class="testimonial-card__header">
                             <div class="testimonial-card__avatar" aria-hidden="true">
                                 <i class="fas fa-user"></i>
                             </div>
                             <div class="testimonial-card__meta">
-                                <strong class="testimonial-card__name">Marcela M.</strong>
-                                <time class="testimonial-card__date" datetime="2026-08-22">22 ago 2026</time>
+                                <strong class="testimonial-card__name">Oscar Z.</strong>
+                                <time class="testimonial-card__date" datetime="2026-12-10">10 dic 2026</time>
                             </div>
                             <div class="testimonial-card__stars" aria-label="Calificación: 5 estrellas">
                                 <span aria-hidden="true">★★★★★</span>
                             </div>
                         </div>
                         <blockquote class="testimonial-card__text">
-                            "Prontitud, buena asesoría sobre lo que necesitaba, excelente servicio."
+                            "Buen trabajo, a tiempo y responsables."
                         </blockquote>
                         <div class="testimonial-card__verified">
                             <i class="fas fa-check-circle" aria-hidden="true"></i>
@@ -915,8 +886,54 @@
                         </div>
                     </article>
 
-                    <!-- Testimonio 2: Juan B. -->
+                    <!-- Testimonio 2: Bryan V. -->
                     <article class="testimonial-card testimonial-card--featured reveal-on-scroll" id="testimonial-2" role="listitem">
+                        <div class="testimonial-card__header">
+                            <div class="testimonial-card__avatar" aria-hidden="true">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="testimonial-card__meta">
+                                <strong class="testimonial-card__name">Bryan V.</strong>
+                                <time class="testimonial-card__date" datetime="2026-11-13">13 nov 2026</time>
+                            </div>
+                            <div class="testimonial-card__stars" aria-label="Calificación: 5 estrellas">
+                                <span aria-hidden="true">★★★★★</span>
+                            </div>
+                        </div>
+                        <blockquote class="testimonial-card__text">
+                            "Excelente 5 estrellas por un servicio bueno, respuesta rápida y me brindaron solución de la mejor manera a mi problema."
+                        </blockquote>
+                        <div class="testimonial-card__verified">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            Reseña verificada
+                        </div>
+                    </article>
+
+                    <!-- Testimonio 3: Joaquín P. -->
+                    <article class="testimonial-card reveal-on-scroll" id="testimonial-3" role="listitem">
+                        <div class="testimonial-card__header">
+                            <div class="testimonial-card__avatar" aria-hidden="true">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="testimonial-card__meta">
+                                <strong class="testimonial-card__name">Joaquín P.</strong>
+                                <time class="testimonial-card__date" datetime="2026-11-01">1 nov 2026</time>
+                            </div>
+                            <div class="testimonial-card__stars" aria-label="Calificación: 5 estrellas">
+                                <span aria-hidden="true">★★★★★</span>
+                            </div>
+                        </div>
+                        <blockquote class="testimonial-card__text">
+                            "Muy buen servicio y atención."
+                        </blockquote>
+                        <div class="testimonial-card__verified">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            Reseña verificada
+                        </div>
+                    </article>
+
+                    <!-- Testimonio 4: Juan B. -->
+                    <article class="testimonial-card reveal-on-scroll" id="testimonial-4" role="listitem">
                         <div class="testimonial-card__header">
                             <div class="testimonial-card__avatar" aria-hidden="true">
                                 <i class="fas fa-user"></i>
@@ -938,8 +955,31 @@
                         </div>
                     </article>
 
-                    <!-- Testimonio 3: Oscar Z. -->
-                    <article class="testimonial-card reveal-on-scroll" id="testimonial-3" role="listitem">
+                    <!-- Testimonio 5: Marcela M. -->
+                    <article class="testimonial-card reveal-on-scroll" id="testimonial-5" role="listitem">
+                        <div class="testimonial-card__header">
+                            <div class="testimonial-card__avatar" aria-hidden="true">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="testimonial-card__meta">
+                                <strong class="testimonial-card__name">Marcela M.</strong>
+                                <time class="testimonial-card__date" datetime="2026-08-22">22 ago 2026</time>
+                            </div>
+                            <div class="testimonial-card__stars" aria-label="Calificación: 5 estrellas">
+                                <span aria-hidden="true">★★★★★</span>
+                            </div>
+                        </div>
+                        <blockquote class="testimonial-card__text">
+                            "Prontitud, buena asesoría sobre lo que necesitaba, excelente servicio!"
+                        </blockquote>
+                        <div class="testimonial-card__verified">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            Reseña verificada
+                        </div>
+                    </article>
+
+                    <!-- Testimonio 6: Oscar Z. -->
+                    <article class="testimonial-card reveal-on-scroll" id="testimonial-6" role="listitem">
                         <div class="testimonial-card__header">
                             <div class="testimonial-card__avatar" aria-hidden="true">
                                 <i class="fas fa-user"></i>
@@ -969,7 +1009,7 @@
                         <span class="rating-summary__score">5.0</span>
                         <div class="rating-summary__info">
                             <div class="rating-summary__stars" aria-hidden="true">★★★★★</div>
-                            <span class="rating-summary__count">3 opiniones verificadas</span>
+                            <span class="rating-summary__count">6 opiniones verificadas</span>
                         </div>
                     </div>
                     <a
